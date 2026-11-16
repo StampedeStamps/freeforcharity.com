@@ -1,0 +1,25 @@
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,#1a5fb4);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-9999px;top:0;padding:.75rem 1rem;background:#fff;color:#000;z-index:20;font-weight:700}
+.skip:focus{left:1rem;top:1rem}
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.wrap{width:100%;max-width:var(--wrap,70rem);margin:0 auto;padding:0 1.25rem}
+.show-sm{display:none}
+@media (max-width:620px){.hide-sm{display:none!important}.show-sm{display:inline!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* FreeForCharity.com: a deliberately plain notice page. No brand, no logo, system type. */
+:root{--ink:#1F2328;--paper:#FFFFFF;--mute:#57606A;--rule:#D0D7DE;--link:#0B5CAD;--focus:#0B5CAD;--wrap:40rem}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper)}
+main{min-height:min(80vh,44rem);display:flex;align-items:center}
+.notice{padding-block:3rem}
+.domain{color:var(--mute);margin:0 0 1rem;font-size:1rem}
+h1{font-size:clamp(1.7rem,4.5vw,2.3rem);line-height:1.2;margin:0 0 1rem}
+p{margin:0 0 1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:600;text-decoration:none;color:#fff;background:var(--link);border-radius:.4rem;padding:.75rem 1.2rem;min-height:2.75rem;margin:.5rem 0 1.5rem}
+.btn:hover{background:#08457F}
+.small{font-size:.95rem;color:var(--mute);border-top:1px solid var(--rule);padding-top:1rem}
